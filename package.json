@@ -1,0 +1,27 @@
+{
+  "name": "unused-deps",
+  "version": "1.0.0",
+  "description": "Find dependencies in package.json that are never imported in your source code. Zero dependencies.",
+  "type": "module",
+  "bin": {
+    "unused-deps": "./bin/unused-deps.mjs"
+  },
+  "files": [
+    "bin/"
+  ],
+  "keywords": [
+    "dependencies",
+    "unused",
+    "cleanup",
+    "lint",
+    "devtools",
+    "cli",
+    "zero-dependencies"
+  ],
+  "license": "MIT",
+  "author": "mivirize",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mivirize/unused-deps"
+  }
+}
